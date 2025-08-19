@@ -26,7 +26,7 @@ By examining environmental, operational, and human-related factors, the system p
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Keero423/construction-accident-risk-prediction.git
+git clone https://github.com/Keer0423/construction-accident-risk-prediction.git
 cd construction-accident-risk-prediction
 
 # 2. Install dependencies
